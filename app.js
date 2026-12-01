@@ -1,56 +1,56 @@
 // قاعدة بيانات MediSpot v5 الشاملة لجميع صيدليات عمان وأصناف الأدوية والمستحضرات
 const ammanPharmacies = [
-    { id: 1, name: "صيدلية عبدون النموذجية", district: "عبدون", phone: "06-5921100", hours: "24 ساعة طوال الأسبوع", image: "images/pharmacy_storefront.png" },
-    { id: 2, name: "صيدلية تاج الصويفية", district: "الصويفية", phone: "06-5812233", hours: "08:00 ص - 01:00 ليلاً", image: "images/pharmacy_amman_east.png" },
-    { id: 3, name: "صيدلية التخصصي الشميساني", district: "الشميساني", phone: "06-5602211", hours: "24 ساعة طوال الأسبوع", image: "images/pharmacy_storefront.png" },
-    { id: 4, name: "صيدلية الأردن الكبرى", district: "الجبيهة", phone: "06-5341122", hours: "24 ساعة طوال الأسبوع", image: "images/pharmacy_amman_east.png" },
-    { id: 5, name: "صيدلية الجامعة الوطنية", district: "شارع الجامعة", phone: "06-5355000", hours: "08:00 ص - 12:00 منتصف الليل", image: "images/pharmacy_storefront.png" },
-    { id: 6, name: "صيدلية الأمل الرقمية", district: "تلاع العلي", phone: "06-5522334", hours: "08:00 ص - 11:30 مساءً", image: "images/pharmacy_amman_east.png" },
-    { id: 7, name: "صيدلية خلدا ودابوق الحديثة", district: "خلدا ودابوق", phone: "06-5334455", hours: "08:00 ص - 12:00 منتصف الليل", image: "images/pharmacy_storefront.png" },
-    { id: 8, name: "صيدلية مرج الحمام المركزية", district: "مرج الحمام", phone: "06-5712200", hours: "08:30 ص - 11:00 مساءً", image: "images/pharmacy_amman_east.png" },
-    { id: 9, name: "صيدلية شفا بدران التخصصية", district: "شفا بدران", phone: "06-5231144", hours: "24 ساعة طوال الأسبوع", image: "images/pharmacy_storefront.png" },
-    { id: 10, name: "صيدلية أبو نصير الشاملة", district: "أبو نصير", phone: "06-5235566", hours: "08:00 ص - 11:00 مساءً", image: "images/pharmacy_amman_east.png" },
-    { id: 11, name: "صيدلية طبربور الكبرى", district: "طبربور", phone: "06-5051122", hours: "24 ساعة طوال الأسبوع", image: "images/pharmacy_storefront.png" },
-    { id: 12, name: "صيدلية سحاب المركزية", district: "سحاب", phone: "06-4023344", hours: "08:00 ص - 11:00 مساءً", image: "images/pharmacy_amman_east.png" },
-    { id: 13, name: "صيدلية جبل عمان التاريخية", district: "جبل عمان واللويبدة", phone: "06-4621188", hours: "08:00 ص - 10:00 مساءً", image: "images/pharmacy_storefront.png" },
-    { id: 14, name: "صيدلية السلط والضواحي", district: "السلط وضواحي عمان", phone: "05-3551122", hours: "24 ساعة طوال الأسبوع", image: "images/pharmacy_amman_east.png" }
+    { id: 1, name: "صيدلية عبدون النموذجية", district: "عبدون", phone: "06-5921100", hours: "24 ساعة طوال الأسبوع", image: "pharmacy_storefront.png" },
+    { id: 2, name: "صيدلية تاج الصويفية", district: "الصويفية", phone: "06-5812233", hours: "08:00 ص - 01:00 ليلاً", image: "pharmacy_amman_east.png" },
+    { id: 3, name: "صيدلية التخصصي الشميساني", district: "الشميساني", phone: "06-5602211", hours: "24 ساعة طوال الأسبوع", image: "pharmacy_storefront.png" },
+    { id: 4, name: "صيدلية الأردن الكبرى", district: "الجبيهة", phone: "06-5341122", hours: "24 ساعة طوال الأسبوع", image: "pharmacy_amman_east.png" },
+    { id: 5, name: "صيدلية الجامعة الوطنية", district: "شارع الجامعة", phone: "06-5355000", hours: "08:00 ص - 12:00 منتصف الليل", image: "pharmacy_storefront.png" },
+    { id: 6, name: "صيدلية الأمل الرقمية", district: "تلاع العلي", phone: "06-5522334", hours: "08:00 ص - 11:30 مساءً", image: "pharmacy_amman_east.png" },
+    { id: 7, name: "صيدلية خلدا ودابوق الحديثة", district: "خلدا ودابوق", phone: "06-5334455", hours: "08:00 ص - 12:00 منتصف الليل", image: "pharmacy_storefront.png" },
+    { id: 8, name: "صيدلية مرج الحمام المركزية", district: "مرج الحمام", phone: "06-5712200", hours: "08:30 ص - 11:00 مساءً", image: "pharmacy_amman_east.png" },
+    { id: 9, name: "صيدلية شفا بدران التخصصية", district: "شفا بدران", phone: "06-5231144", hours: "24 ساعة طوال الأسبوع", image: "pharmacy_storefront.png" },
+    { id: 10, name: "صيدلية أبو نصير الشاملة", district: "أبو نصير", phone: "06-5235566", hours: "08:00 ص - 11:00 مساءً", image: "/pharmacy_amman_east.png" },
+    { id: 11, name: "صيدلية طبربور الكبرى", district: "طبربور", phone: "06-5051122", hours: "24 ساعة طوال الأسبوع", image: "pharmacy_storefront.png" },
+    { id: 12, name: "صيدلية سحاب المركزية", district: "سحاب", phone: "06-4023344", hours: "08:00 ص - 11:00 مساءً", image: "pharmacy_amman_east.png" },
+    { id: 13, name: "صيدلية جبل عمان التاريخية", district: "جبل عمان واللويبدة", phone: "06-4621188", hours: "08:00 ص - 10:00 مساءً", image: "pharmacy_storefront.png" },
+    { id: 14, name: "صيدلية السلط والضواحي", district: "السلط وضواحي عمان", phone: "05-3551122", hours: "24 ساعة طوال الأسبوع", image: "pharmacy_amman_east.png" }
 ];
 
 let itemsCatalog = [
     // 1. العناية بالبشرة
-    { id: 1, name: "سيرافيه غسول مرطب للوجه (CeraVe Hydrating Cleanser)", category: "العناية بالبشرة", active: "حمض الهيالورونيك والسيراميدات 473 مل", price: "16.50 د.أ", pharmacyId: 1, status: "متوفر", image: "images/skincare_cerave.png" },
-    { id: 2, name: "لاروش بوزيه واقي شمس (La Roche-Posay Anthelios SPF50+)", category: "العناية بالبشرة", active: "حماية للبشرة الحساسة والجافة", price: "21.00 د.أ", pharmacyId: 3, status: "متوفر", image: "images/skincare_cerave.png" },
-    { id: 3, name: "كريم بيبانثين المرطب (Bepanthen Moisturizing Cream)", category: "العناية بالبشرة", active: "ديكسبانثينول لترميم البشرة 50 غم", price: "4.80 د.أ", pharmacyId: 2, status: "متوفر", image: "images/dermatology_cream.png" },
-    { id: 4, name: "كريم فيوسيدين المضاد (Fucidin Cream)", category: "العناية بالبشرة", active: "حمض الفيوسيديك لالتهابات الجلد 30 غم", price: "3.25 د.أ", pharmacyId: 4, status: "متوفر", image: "images/dermatology_cream.png" },
-    { id: 5, name: "سيتافيل كريم مرطب للبشرة الجافة (Cetaphil Cream)", category: "العناية بالبشرة", active: "ترطيب مكثف بدون عطور 100 غم", price: "12.75 د.أ", pharmacyId: 7, status: "متوفر", image: "images/skincare_cerave.png" },
+    { id: 1, name: "سيرافيه غسول مرطب للوجه (CeraVe Hydrating Cleanser)", category: "العناية بالبشرة", active: "حمض الهيالورونيك والسيراميدات 473 مل", price: "16.50 د.أ", pharmacyId: 1, status: "متوفر", image: "skincare_cerave.png" },
+    { id: 2, name: "لاروش بوزيه واقي شمس (La Roche-Posay Anthelios SPF50+)", category: "العناية بالبشرة", active: "حماية للبشرة الحساسة والجافة", price: "21.00 د.أ", pharmacyId: 3, status: "متوفر", image: "skincare_cerave.png" },
+    { id: 3, name: "كريم بيبانثين المرطب (Bepanthen Moisturizing Cream)", category: "العناية بالبشرة", active: "ديكسبانثينول لترميم البشرة 50 غم", price: "4.80 د.أ", pharmacyId: 2, status: "متوفر", image: "dermatology_cream.png" },
+    { id: 4, name: "كريم فيوسيدين المضاد (Fucidin Cream)", category: "العناية بالبشرة", active: "حمض الفيوسيديك لالتهابات الجلد 30 غم", price: "3.25 د.أ", pharmacyId: 4, status: "متوفر", image: "dermatology_cream.png" },
+    { id: 5, name: "سيتافيل كريم مرطب للبشرة الجافة (Cetaphil Cream)", category: "العناية بالبشرة", active: "ترطيب مكثف بدون عطور 100 غم", price: "12.75 د.أ", pharmacyId: 7, status: "متوفر", image: "skincare_cerave.png" },
 
     // 2. العناية بالشعر والجسم
-    { id: 6, name: "شامبو فيتشي ديركوس لتساقط الشعر (Vichy Dercos Shampoo)", category: "العناية بالشعر", active: "أمينيكسيل وفيتامينات مغذية للشعر 200 مل", price: "18.50 د.أ", pharmacyId: 1, status: "متوفر", image: "images/haircare_bodycare.png" },
-    { id: 7, name: "بيوديرما لوشن مرطب للجسم (Bioderma Atoderm Lotion)", category: "العناية بالجسم", active: "عناية يومية للبشرة الجافة جداً 500 مل", price: "19.00 د.أ", pharmacyId: 3, status: "متوفر", image: "images/haircare_bodycare.png" },
-    { id: 8, name: "شامبو نيزورال القاتل للفطريات والقشرة (Nizoral Shampoo)", category: "العناية بالشعر", active: "كيتوكوكسينول 2% للقشرة المستعصية", price: "7.90 د.أ", pharmacyId: 5, status: "متوفر", image: "images/haircare_bodycare.png" },
+    { id: 6, name: "شامبو فيتشي ديركوس لتساقط الشعر (Vichy Dercos Shampoo)", category: "العناية بالشعر", active: "أمينيكسيل وفيتامينات مغذية للشعر 200 مل", price: "18.50 د.أ", pharmacyId: 1, status: "متوفر", image: "haircare_bodycare.png" },
+    { id: 7, name: "بيوديرما لوشن مرطب للجسم (Bioderma Atoderm Lotion)", category: "العناية بالجسم", active: "عناية يومية للبشرة الجافة جداً 500 مل", price: "19.00 د.أ", pharmacyId: 3, status: "متوفر", image: "haircare_bodycare.png" },
+    { id: 8, name: "شامبو نيزورال القاتل للفطريات والقشرة (Nizoral Shampoo)", category: "العناية بالشعر", active: "كيتوكوكسينول 2% للقشرة المستعصية", price: "7.90 د.أ", pharmacyId: 5, status: "متوفر", image: "haircare_bodycare.png" },
 
     // 3. مسكنات ومضادات التهاب
-    { id: 9, name: "بنادول إكسترا (Panadol Extra)", category: "أدوية علاجية", active: "باراسيتامول + كافيين (صداع وألم)", price: "1.85 د.أ", pharmacyId: 4, status: "متوفر", image: "images/panadol_extra.png" },
-    { id: 10, name: "بروفينال 400 ملغم (Profinal / Ibuprofen)", category: "أدوية علاجية", active: "إيبوبروفين مضاد للالتهاب والمسكنات", price: "2.10 د.أ", pharmacyId: 2, status: "متوفر", image: "images/profinal_ibuprofen.png" },
-    { id: 11, name: "شراب بنادول للأطفال (Panadol Baby & Infant)", category: "أدوية علاجية", active: "مسكن خافض حرارة للأطفال", price: "1.95 د.أ", pharmacyId: 6, status: "متوفر", image: "images/panadol_baby.png" },
-    { id: 12, name: "فولتارين إيمولجل (Voltaren Emulgel 100g)", category: "أدوية علاجية", active: "ديكلوفيناك مسكن موضع للعضلات والمفاصل", price: "6.80 د.أ", pharmacyId: 8, status: "متوفر", image: "images/dermatology_cream.png" },
+    { id: 9, name: "بنادول إكسترا (Panadol Extra)", category: "أدوية علاجية", active: "باراسيتامول + كافيين (صداع وألم)", price: "1.85 د.أ", pharmacyId: 4, status: "متوفر", image: "panadol_extra.png" },
+    { id: 10, name: "بروفينال 400 ملغم (Profinal / Ibuprofen)", category: "أدوية علاجية", active: "إيبوبروفين مضاد للالتهاب والمسكنات", price: "2.10 د.أ", pharmacyId: 2, status: "متوفر", image: "profinal_ibuprofen.png" },
+    { id: 11, name: "شراب بنادول للأطفال (Panadol Baby & Infant)", category: "أدوية علاجية", active: "مسكن خافض حرارة للأطفال", price: "1.95 د.أ", pharmacyId: 6, status: "متوفر", image: "panadol_baby.png" },
+    { id: 12, name: "فولتارين إيمولجل (Voltaren Emulgel 100g)", category: "أدوية علاجية", active: "ديكلوفيناك مسكن موضع للعضلات والمفاصل", price: "6.80 د.أ", pharmacyId: 8, status: "متوفر", image: "dermatology_cream.png" },
 
     // 4. أدوية علاجية ومضادات حيوية
-    { id: 13, name: "أوجمنتين 1 غرام (Augmentin 1g Tablets)", category: "أدوية علاجية", active: "أمكسيسيلين + حمض الكلافولانيك (مضاد حيوي)", price: "8.40 د.أ", pharmacyId: 5, status: "متوفر", image: "images/augmentin_1g.png" },
-    { id: 14, name: "زيثروماكس 500 ملغم (Zithromax 500mg)", category: "أدوية علاجية", active: "أزيثروميسين مضاد حيوي واسع المجال", price: "7.20 د.أ", pharmacyId: 9, status: "متوفر", image: "images/augmentin_1g.png" },
+    { id: 13, name: "أوجمنتين 1 غرام (Augmentin 1g Tablets)", category: "أدوية علاجية", active: "أمكسيسيلين + حمض الكلافولانيك (مضاد حيوي)", price: "8.40 د.أ", pharmacyId: 5, status: "متوفر", image: "augmentin_1g.png" },
+    { id: 14, name: "زيثروماكس 500 ملغم (Zithromax 500mg)", category: "أدوية علاجية", active: "أزيثروميسين مضاد حيوي واسع المجال", price: "7.20 د.أ", pharmacyId: 9, status: "متوفر", image: "augmentin_1g.png" },
 
     // 5. أدوية الأمراض المزمنة
-    { id: 15, name: "جلوكوفاج 500 ملغم (Glucophage 500mg)", category: "أدوية مزمنة", active: "ميتفورمين لمنظم السكري 50 قرص", price: "3.10 د.أ", pharmacyId: 4, status: "متوفر", image: "images/glucophage_500mg.png" },
-    { id: 16, name: "كونكور 5 ملغم (Concor 5mg)", category: "أدوية مزمنة", active: "بيسوبرولول منظم ضغط الدم وضربات القلب", price: "5.20 د.أ", pharmacyId: 3, status: "متوفر", image: "images/concor_5mg.png" },
-    { id: 17, name: "أقلام إنسولين لانتوس (Lantus SoloStar Pen)", category: "أدوية مزمنة", active: "إنسولين جلارجين ممتد المفعول للسكري", price: "32.50 د.أ", pharmacyId: 1, status: "متوفر", image: "images/insulin_pen.png" },
+    { id: 15, name: "جلوكوفاج 500 ملغم (Glucophage 500mg)", category: "أدوية مزمنة", active: "ميتفورمين لمنظم السكري 50 قرص", price: "3.10 د.أ", pharmacyId: 4, status: "متوفر", image: "glucophage_500mg.png" },
+    { id: 16, name: "كونكور 5 ملغم (Concor 5mg)", category: "أدوية مزمنة", active: "بيسوبرولول منظم ضغط الدم وضربات القلب", price: "5.20 د.أ", pharmacyId: 3, status: "متوفر", image: "concor_5mg.png" },
+    { id: 17, name: "أقلام إنسولين لانتوس (Lantus SoloStar Pen)", category: "أدوية مزمنة", active: "إنسولين جلارجين ممتد المفعول للسكري", price: "32.50 د.أ", pharmacyId: 1, status: "متوفر", image: "insulin_pen.png" },
 
     // 6. الجهاز التنفسي والهضمي
-    { id: 18, name: "بخاخ فنتولين للربو (Ventolin Inhaler)", category: "أدوية علاجية", active: "سالبوتامول موسع شعب هوائية 200 جرعة", price: "4.60 د.أ", pharmacyId: 3, status: "متوفر", image: "images/ventolin_inhaler.png" },
-    { id: 19, name: "نكسيوم 40 ملغم (Nexium 40mg Control)", category: "أدوية علاجية", active: "إيسوميبرازول لعلاج حموضة وقرحة المعدة", price: "11.20 د.أ", pharmacyId: 10, status: "متوفر", image: "images/nexium_stomach.png" },
+    { id: 18, name: "بخاخ فنتولين للربو (Ventolin Inhaler)", category: "أدوية علاجية", active: "سالبوتامول موسع شعب هوائية 200 جرعة", price: "4.60 د.أ", pharmacyId: 3, status: "متوفر", image: "ventolin_inhaler.png" },
+    { id: 19, name: "نكسيوم 40 ملغم (Nexium 40mg Control)", category: "أدوية علاجية", active: "إيسوميبرازول لعلاج حموضة وقرحة المعدة", price: "11.20 د.أ", pharmacyId: 10, status: "متوفر", image: "nexium_stomach.png" },
 
     // 7. فيتامينات ومكملات
-    { id: 20, name: "أوميغا 3 زيت السمك (Omega 3 Fish Oil 1000mg)", category: "فيتامينات ومكملات", active: "أحماض دهنية لصحة القلب والذاكرة", price: "14.50 د.أ", pharmacyId: 11, status: "متوفر", image: "images/omega3_vitamins.png" },
-    { id: 21, name: "قطرة عيون توبرادكس (Tobradex Eye Drops)", category: "أدوية علاجية", active: "توبراميسين + ديكساميثازون لالتهاب العين", price: "4.15 د.أ", pharmacyId: 12, status: "متوفر", image: "images/eye_drops.png" }
+    { id: 20, name: "أوميغا 3 زيت السمك (Omega 3 Fish Oil 1000mg)", category: "فيتامينات ومكملات", active: "أحماض دهنية لصحة القلب والذاكرة", price: "14.50 د.أ", pharmacyId: 11, status: "متوفر", image: "omega3_vitamins.png" },
+    { id: 21, name: "قطرة عيون توبرادكس (Tobradex Eye Drops)", category: "أدوية علاجية", active: "توبراميسين + ديكساميثازون لالتهاب العين", price: "4.15 د.أ", pharmacyId: 12, status: "متوفر", image: "eye_drops.png" }
 ];
 
 let userBookings = JSON.parse(localStorage.getItem('medispot_bookings') || '[]');
